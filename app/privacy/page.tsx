@@ -117,8 +117,8 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-2xl font-semibold text-foreground mb-4">Contact</h2>
             <p className="text-muted-foreground leading-relaxed">
               If you have questions about this privacy policy, please contact us at{" "}
-              <a href="mailto:privacy@glimm.app" className="text-foreground underline hover:no-underline">
-                privacy@glimm.app
+              <a href="mailto:support@dievas.ai" className="text-foreground underline hover:no-underline">
+                support@dievas.ai
               </a>
             </p>
           </section>
