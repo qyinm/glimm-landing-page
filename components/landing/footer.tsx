@@ -36,6 +36,12 @@ export function Footer() {
             >
               Terms
             </Link>
+            <a
+              href="mailto:support@dievas.ai"
+              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Contact
+            </a>
             <Link
               href="https://x.com/quseun"
               target="_blank"
