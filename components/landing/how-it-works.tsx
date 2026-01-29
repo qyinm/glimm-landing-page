@@ -25,7 +25,7 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section className="py-24 px-4 bg-gradient-to-b from-background to-secondary/30">
+    <section id="how-it-works" className="py-24 px-4 bg-gradient-to-b from-background to-secondary/30 scroll-mt-24">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-up">
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">How glimm works</h2>
